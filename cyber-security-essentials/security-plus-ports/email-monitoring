@@ -1,0 +1,10 @@
+# Email & Monitoring
+
+Port 25  - SMTP  - Simple Mail Transfer Protocol - Pushing/sending mail between servers (Plaintext)
+Port 587 - SMTP  - Secure SMTP - Modern, encrypted standard for sending mail via TLS
+Port 110 - POP3  - Post Office Protocol v3 - Downloading mail from server to device, usually deleting it (Plaintext)
+Port 995 - POP3S - Secure Post Office Protocol v3 - Encrypted POP3
+Port 143 - IMAP  - Internet Message Access Protocol - Syncing mail across multiple devices while keeping it on the server (Plaintext)
+Port 993 - IMAPS - Secure Internet Message Access Protocol - Encrypted IMAP
+Ports 161/162 - SNMP - Simple Network Management Protocol - Monitoring network devices (Routers, switches, printers)
+Port 514 - Syslog - Centralized system logging and error message reporting (Plaintext UDP; modern uses TLS on 6514)
