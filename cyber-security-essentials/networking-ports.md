@@ -1,10 +1,9 @@
 Main ports to remember
 
-Port 22    -Secure TCP connection    -    holds a stable connection to end point/user
-Port 23    -Not secure/Telnet/plaintext etc connection    -    rarely used today, very similar to port 22
-Port 53    -DNS connection port    -    direct connection to end point via specific server, e.g. cloudflare/google 
-Port 80    -HTTP connection    -  Legacy internet protocol, unencrypted, normally in plaintext, very exposed
-Port 123    -NTP/Network time protocol    -    Controls all time on PC via connection with local trusted time servers....can go down occasionally
-Port 443    -HTTPS/HTTP1.1/HTTP2/HTTP3    -    Standard modern internet connection    -    Secured/Encrytped
-Port 445    -SMB/Server message block    -    Common attack point via public wifi
-
+Port 22   - SSH [Secure Shell]          - Secure remote login and command-line connection to an endpoint
+Port 23   - Telnet                      - Legacy, unencrypted remote connection (rarely used today, insecure version of port 22)
+Port 53   - DNS [Domain Name System]    - Translates domains to IPs via specific resolvers (e.g., Cloudflare/Google)
+Port 80   - HTTP                        - Legacy internet protocol, unencrypted plaintext, highly exposed
+Port 123  - NTP [Network Time Protocol] - Synchronizes system clocks with trusted time servers
+Port 443  - HTTPS [HTTP/1.1, 2, 3]      - Standard modern internet connection - Secured / Encrypted
+Port 445  - SMB [Server Message Block]  - File/printer sharing - Common attack vector for lateral movement on local networks
