@@ -1,0 +1,5 @@
+# File Transfer
+
+Ports 20/21 - FTP  - File Transfer Protocol         - Control (21) & Data (20) channels (Plaintext)
+Port 22     - SFTP - Secure File Transfer Protocol  - Encrypted file transfer running inside an SSH tunnel
+Port 69     - TFTP - Trivial File Transfer Protocol - Lightweight UDP transfer for configs/firmware (Zero auth/Insecure)
