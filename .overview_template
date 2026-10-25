@@ -1,0 +1,22 @@
+# Lab: [Room Name / Module Title]
+
+## 🎯 Objective
+* A 1-2 sentence description of what the room is teaching (e.g., *Understanding Tier 1 SOC alert triage, identifying brute-force patterns, and executing firewall containment*).
+
+## 🛠️ Tools & Concepts Used
+* **SIEM Dashboard:** Monitoring and filtering critical security alerts.
+* **Firewall Management:** Implementing IP blacklists.
+* **Protocols:** SSH (Port 22), Telnet (Port 23), SSL/TLS.
+
+## 🔍 Investigation Steps
+1. **Detection:** Observed critical alerts for multiple failed login attempts followed by a successful SSH connection.
+2. **Triage:** Identified source malicious IP address (`221.181.185.159`).
+3. **Containment:** Added the malicious IP to the firewall blocklist to halt active traffic.
+4. **Pivoting (Threat Hunting):** Noticed a secondary attack vector from a regional IP; noted the need to cross-reference other log types in a live environment.
+
+## 📌 Key Takeaways & IOCs
+* **Indicators of Compromise (IOCs):**
+  * Malicious IP: IF applicable 
+* **Analyst Note:** additional notes or outside of the box thinking
+
+RENAME TO README. md to show correctly 
